@@ -1,15 +1,30 @@
-Git and Github concepts
-1. Repo: git init
-2. stage environment
-    git add filename
-    git add --all
-    git add .
-3. commit: git commit -m "message"
-4. push: git push origin branch_name
-5. pull: git pull origin branch_name
-6. clone: git clone repo_url
-7. foik/fork: 
+https://git-scm.com
+ 
 
-Git system configuration
-to set username: git config --global user.name "github username"
-to user email: git config --global email "github email"
+git: a version control system
+keep track changes, who makes the changes, when the changes was made.
+
+git and git concepts 
+1. repository(git init)
+2. state environment;        git add filename
+                             git add --all 
+                             git 
+the first allows changes to only one file, the second all your files.
+allow access to changes to track changes
+3.commit;(git commit-m) ; the m means "
+message" in,takes snapshot of the changes, who,how want the changes happen
+4.push; (git push origin branch_name) add updates
+5.pull;(git pull origin branch_name) bring changes from github repository to localmachine using when working with someone.
+6. clone;(git clone repo_url) bring updates from the repository to start to a new project.
+7. foik/fork;(its a remote attention) copying someone  repository and putting it on your own github repository-->
+
+ git system configuration
+to set username: git config --global user.name "your github username"
+to set user email:git config --global user.email " Your giithub email"
+(local instead of local if it will only affect one repository)
+
+
+GoodnewsEmeso
+
+git config --global user.name "GoodnewsEmeso"
+git config --global user.email "goodnewsemesomhi@gmail.com"
